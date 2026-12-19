@@ -1,0 +1,57 @@
+[
+  {
+    "mode": "NULLABLE",
+    "name": "vencimiento",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "deuda",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "numero_cuota",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "cuota_eur",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "capital_eur",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "intereses_eur",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "gastos_eur",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "saldo_deuda_tras_cuota_eur",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "fuente",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "pagina",
+    "type": "STRING"
+  },
+  {
+    "mode": "NULLABLE",
+    "name": "fecha_corte",
+    "type": "STRING"
+  }
+]
