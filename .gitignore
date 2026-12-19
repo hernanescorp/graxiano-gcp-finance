@@ -1,0 +1,70 @@
+# ==============================
+# Terraform
+# ==============================
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ==============================
+# Google Cloud credentials
+# ==============================
+credentials/
+secrets/
+service-account*.json
+*-key.json
+application_default_credentials.json
+*.pem
+*.key
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# ==============================
+# Financial and local data
+# ==============================
+data/
+*.csv
+*.xlsx
+*.parquet
+*.pdf
+
+# ==============================
+# Databricks
+# ==============================
+.databricks/
+.databrickscfg
+
+# ==============================
+# IDE and operating system
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
