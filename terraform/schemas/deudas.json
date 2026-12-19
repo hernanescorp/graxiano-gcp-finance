@@ -1,0 +1,54 @@
+[
+  {
+    "name": "vencimiento",
+    "type": "DATE"
+  },
+  {
+    "name": "deuda",
+    "type": "STRING"
+  },
+  {
+    "name": "numero_cuota",
+    "type": "INTEGER"
+  },
+  {
+    "name": "cuota_eur",
+    "type": "NUMERIC"
+  },
+  {
+    "name": "capital_eur",
+    "type": "NUMERIC"
+  },
+  {
+    "name": "intereses_eur",
+    "type": "NUMERIC"
+  },
+  {
+    "name": "gastos_eur",
+    "type": "NUMERIC"
+  },
+  {
+    "name": "saldo_deuda_tras_cuota_eur",
+    "type": "NUMERIC"
+  },
+  {
+    "name": "fuente",
+    "type": "STRING"
+  },
+  {
+    "name": "pagina",
+    "type": "INTEGER"
+  },
+  {
+    "name": "fecha_corte",
+    "type": "DATE"
+  },
+  {
+    "name": "_ingestion_timestamp",
+    "type": "TIMESTAMP"
+  },
+  {
+    "name": "_source",
+    "type": "STRING"
+  }
+]
